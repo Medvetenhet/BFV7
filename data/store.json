@@ -253,7 +253,7 @@
             "description": "使用紅茶搭配奶精調和，香濃順口，是最受歡迎的經典飲品。",
             "image_url": "/imgs/menu/milk-tea.webp"
           },
-          "qty": 1
+          "qty": 2
         },
         {
           "item": {
@@ -267,7 +267,7 @@
           "qty": 3
         }
       ],
-      "total": 250,
+      "total": 280,
       "status": "pending",
       "createdAt": "2026-04-03T22:36:53.556Z",
       "userId": "0001"
